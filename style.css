@@ -1,0 +1,199 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 0;
+  color: black;
+  background-color: bisque;
+}
+
+p {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-style: italic;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header,
+nav,
+section {
+  width: 100%;
+  border-bottom: 1px solid #000;
+  padding: 20px 0;
+}
+
+footer {
+  width: 100%;
+  border-top: 1px solid #000; 
+  
+  padding: 20px 0;
+  text-align: center;
+}
+
+header {
+  text-align: center;
+}
+
+.nav-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #000;
+  font-weight: bold;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.container img {
+  width: 100%;
+  height: 400px;
+}
+
+.col-text {
+  flex: 2;
+}
+.col-img {
+  flex: 1;
+}
+
+.col-img img {
+  width: 100%;
+  height: auto;
+  border: 1px solid #000;
+}
+
+.winners-list {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.winner-col {
+  flex: 1;
+  font-size: 0.85em;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 395px;
+  object-fit: cover;
+  border: 1px solid #000;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  margin: 20px auto;
+  gap: 10px;
+}
+
+input,
+textarea,
+button {
+  padding: 10px;
+  border: 1px solid #000;
+}
+
+.form-btns {
+  display: flex;
+  gap: 10px;
+}
+
+.form-btns button {
+  flex: 1;
+  cursor: pointer;
+  background: none;
+  background-color: peru;
+}
+
+#kontakt {
+  border-bottom: none;
+}
+
+nav,
+footer,
+#galeria,
+#historia {
+  background-color: peru;
+}
+
+@media (max-width: 800px) {
+  .container {
+    padding: 0 15px;
+  }
+}
+
+.col-img img,
+.container img {
+  height: auto !important;
+  max-width: 100%;
+}
+
+.gallery-grid {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)) !important;
+}
+
+@media (max-width: 768px) {
+  .nav-flex {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .row {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .col-text,
+  .col-img {
+    width: 100%;
+    flex: none;
+  }
+
+  .winners-list {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .winner-col {
+    width: 100%;
+    border-bottom: 1px dashed #000;
+    padding-bottom: 10px;
+  }
+
+  .gallery-grid img {
+    height: 250px !important;
+  }
+
+  form {
+    width: 100%;
+    max-width: 100%;
+  }
+}
